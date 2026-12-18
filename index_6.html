@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<title>Ashutosh Singh (@ashuuu.writes) — Video Editor & Colorist</title>
+<meta name="description" content="Portfolio of Ashutosh Singh (ashuuu.writes), video editor and colorist. Reels, music videos and promos for labels, brands and top creators.">
+<meta property="og:title" content="Ashutosh Singh — Video Editor & Colorist">
+<meta property="og:description" content="Cinematic edits and color grading that hold attention. Open for paid work.">
+<meta name="theme-color" content="#05030f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
+<style>
+:root{--muted:#cfc9ee;--acc:#b9a7ff;--ink:#0b0720}
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden;scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Manrope",system-ui,sans-serif;color:#fff;line-height:1.6;background:linear-gradient(#0a0620,#02030a);overflow-x:hidden;-webkit-font-smoothing:antialiased;text-shadow:0 1px 14px rgba(0,0,10,.6)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1140px,92%);margin:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+#sea{position:fixed;inset:0;width:100%;height:100%;z-index:-3;display:block}
+.veil{position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(3,2,14,.10),rgba(3,2,14,.28))}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:40;pointer-events:none}
+.glass{background:rgba(20,14,56,.38);backdrop-filter:blur(14px) saturate(1.35);-webkit-backdrop-filter:blur(14px) saturate(1.35);border:1px solid rgba(190,170,255,.24);border-radius:26px;box-shadow:0 20px 50px rgba(0,0,15,.4),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -20px 40px rgba(160,130,255,.06)}
+.disp{font-family:"Bricolage Grotesque","Manrope",sans-serif;font-weight:800}
+.wob{}
+
+nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+.pillbar{width:min(1040px,92%);margin:auto;height:58px;padding:0 9px 0 18px;display:flex;align-items:center;justify-content:space-between;border-radius:100px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+.mark{width:32px;height:32px;border-radius:10px;background:#fff;color:var(--ink);display:grid;place-items:center;font:800 14px "Bricolage Grotesque",sans-serif;transform:rotate(-6deg);text-shadow:none}
+.links{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:600;color:var(--muted)}
+.links a:hover{color:#fff}
+.pill{padding:10px 20px;border-radius:100px;background:#fff;color:var(--ink)!important;font-weight:800;font-size:14px;text-shadow:none;transition:transform .2s}
+.pill:hover{transform:translateY(-1px)}
+
+.hero{padding:140px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:100px;font-size:13px;font-weight:600;margin-bottom:22px}
+.status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(40px,6.4vw,80px);line-height:1.02;font-weight:800;letter-spacing:-2px;margin-bottom:22px;text-shadow:0 6px 40px rgba(60,30,140,.5)}
+.lead{color:#e8e4ff;font-size:17px;max-width:520px;margin-bottom:30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:100px;font-weight:700;font-size:15px;text-shadow:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:#fff;color:var(--ink);box-shadow:0 12px 30px rgba(0,30,50,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(10px)}
+.photo{width:min(320px,78vw);margin:auto;padding:10px;border-radius:34px;animation:bob 8s ease-in-out infinite}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:25px}
+@keyframes bob{50%{transform:translateY(-14px) rotate(.8deg)}}
+
+.marquee{overflow:hidden;max-width:100vw;padding:46px 0 6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;align-items:center;gap:30px;width:max-content;animation:slide 46s linear infinite}
+.track span{font:800 clamp(40px,8vw,88px)/1 "Bricolage Grotesque",sans-serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.95);white-space:nowrap;text-shadow:none}
+.track span:nth-of-type(even){color:#fff;-webkit-text-stroke:0}
+.track i{width:16px;height:16px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#fff,rgba(255,255,255,.2));box-shadow:0 0 0 1px rgba(255,255,255,.6)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:28px 10px;margin-top:40px}
+.stat{text-align:center;padding:0 10px}
+.stat+.stat{border-left:1px solid rgba(255,255,255,.2)}
+.stat h3{font:800 clamp(28px,4vw,44px)/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-1px}
+.stat p{color:var(--muted);font-size:14px;font-weight:600;margin-top:4px}
+
+section{padding:80px 0}
+.head{max-width:660px;margin-bottom:44px}
+.head h2{font:800 clamp(30px,4.6vw,50px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-1.5px;margin-bottom:12px}
+.head p{color:#e8e4ff;font-size:16px}
+
+.brands{padding:38px 28px;text-align:center}
+.brands p{color:var(--muted);font-size:14px;font-weight:600;margin-bottom:26px}
+.logos{display:flex;flex-wrap:wrap;gap:34px;justify-content:center;align-items:center}
+.logos img{height:46px;object-fit:contain;mix-blend-mode:screen;opacity:1;filter:brightness(1.4) saturate(1.2);transition:opacity .2s,transform .2s}
+.logos img:hover{opacity:1;transform:scale(1.08)}
+.logos .zee{height:36px}
+.logos .tag{padding:9px 18px;border:1px solid rgba(255,255,255,.35);border-radius:100px;font-size:14px;font-weight:700}
+
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;perspective:1200px}
+.reel{overflow:hidden;transition:transform .2s ease-out;will-change:transform}
+.media{position:relative;height:440px;background:#05030f}
+.media img{width:100%;height:100%;object-fit:contain}
+.views{position:absolute;top:14px;right:14px;padding:6px 12px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:100px;font-size:13px;font-weight:800;text-shadow:none}
+.grade{position:absolute;left:14px;bottom:14px;padding:5px 11px;background:rgba(2,18,31,.78);backdrop-filter:blur(6px);border-radius:100px;font-size:12px;font-weight:600;color:#e3dcff}
+.info{padding:20px 22px 22px}
+.info h3{font-size:17px;font-weight:800;letter-spacing:-.3px}
+.info p{color:var(--muted);font-size:14px;margin-top:2px}
+
+.svc{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.svc .head{margin:0}
+.rows{padding:6px 28px}
+.row{padding:22px 0;display:grid;grid-template-columns:210px 1fr;gap:20px}
+.row+.row{border-top:1px solid rgba(255,255,255,.18)}
+.row h3{font:800 20px "Bricolage Grotesque",sans-serif}
+.row p{color:var(--muted);font-size:15px}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote{padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.quote blockquote{font-size:16.5px;font-weight:600;line-height:1.55}
+.who{display:flex;align-items:center;gap:12px}
+.av{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font:800 14px "Bricolage Grotesque",sans-serif;text-shadow:none}
+.who b{display:block;font-size:14px}
+.who span{font-size:13px;color:var(--muted)}
+
+.cta{padding:70px 28px;text-align:center;border-radius:34px}
+.cta h2{font:800 clamp(30px,5vw,56px)/1.04 "Bricolage Grotesque",sans-serif;letter-spacing:-1.8px;max-width:680px;margin:0 auto 14px}
+.cta p{color:#e8e4ff;max-width:480px;margin:0 auto 30px}
+.cta .btns{justify-content:center}
+footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:14px}
+footer b{color:#fff}
+
+.tiltbtn{position:fixed;right:16px;bottom:16px;z-index:60;display:none;padding:12px 18px;border-radius:100px;font:700 13px Manrope,sans-serif;color:var(--ink);background:#fff;border:0;box-shadow:0 10px 30px rgba(0,25,45,.4);cursor:pointer;text-shadow:none}
+.toast{position:fixed;left:50%;bottom:26px;z-index:70;transform:translate(-50%,30px);opacity:0;padding:14px 22px;border-radius:100px;font-size:14px;font-weight:700;text-align:center;width:max-content;max-width:90vw;pointer-events:none;transition:.35s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.hero-text>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-text>*:nth-child(2){animation-delay:.08s}.hero-text>*:nth-child(3){animation-delay:.16s}.hero-text>*:nth-child(4){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+@media(max-width:860px){
+  .links a:not(.pill){display:none}
+  .hero{padding-top:110px}
+  .hero-grid,.svc{grid-template-columns:1fr;gap:36px}
+  .reels,.quotes{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:4px}
+  section{padding:56px 0}
+  .stat h3{font-size:26px}.stat p{font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wob{filter:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="sea" aria-hidden="true"></canvas>
+<div class="veil"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button class="tiltbtn" id="tiltBtn">Enable tilt</button>
+<div class="toast glass" id="toast" role="status"></div>
+
+<nav>
+  <div class="pillbar glass">
+    <a href="#" class="brand"><span class="mark">A</span>Ashutosh Singh</a>
+    <div class="links">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#reviews">Reviews</a>
+      <a href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener" class="pill hire">Hire me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="status glass"><i></i>Open for paid edits</div>
+      <h1 class="wob">Video editing that looks like cinema and holds attention.</h1>
+      <p class="lead">I'm <b>Ashutosh Singh</b> (@ashuuu.writes), a video editor and colorist. I cut reels, music videos and promos for labels, brands and top Instagram creators.</p>
+      <div class="btns">
+        <a href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener" class="btn btn-main hire">Hire me for an edit</a>
+        <a href="mailto:ashuuuwrites01@gmail.com?subject=Video%20edit%20request&body=Hi%20Ashutosh%2C%0A%0AI%20saw%20your%20portfolio%20and%20want%20a%20video%20edited.%20Here%20are%20the%20details%3A%0A" class="btn btn-ghost">Email me</a>
+      </div>
+    </div>
+    <div class="photo glass"><img src="1000435956.jpg" alt="Ashutosh Singh"></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Reels</span><i></i><span>Color grading</span><i></i><span>Music videos</span><i></i><span>Promos</span><i></i><span>Audio sync</span><i></i>
+  <span>Reels</span><i></i><span>Color grading</span><i></i><span>Music videos</span><i></i><span>Promos</span><i></i><span>Audio sync</span><i></i>
+</div></div>
+
+<div class="wrap">
+  <div class="stats glass">
+    <div class="stat"><h3>30M+</h3><p>Total views</p></div>
+    <div class="stat"><h3>5+ years</h3><p>Experience</p></div>
+    <div class="stat"><h3>1000+</h3><p>Projects delivered</p></div>
+  </div>
+</div>
+
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="brands glass">
+      <p>Work and collaborations with</p>
+      <div class="logos">
+        <img src="netflix.jpg" alt="Netflix"><img src="spotify.jpg" alt="Spotify"><img src="tseries.jpg" alt="T-Series">
+        <img src="amazon.jpg" alt="Amazon Prime"><img src="zeemusic.jpg" alt="Zee Music" class="zee">
+        <span class="tag">Top Instagram influencers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head"><h2 class="wob">Reels with millions of views</h2><p>A few of my best-performing edits, with the grade and pacing that kept people watching.</p></div>
+    <div class="reels">
+      <article class="reel glass tilt">
+        <div class="media"><div class="views">15.6M views</div><div class="grade">Rec.709 grade, LUT v4</div><img src="reel1.jpg" alt="Cinematic romance edit, 15.6M views"></div>
+        <div class="info"><h3>Cinematic Romance Edit</h3><p>Rich grade and an emotional rhythm</p></div>
+      </article>
+      <article class="reel glass tilt">
+        <div class="media"><div class="views">1.9M views</div><div class="grade">Mood and vibe grade</div><img src="reel2.jpg" alt="Vibes and aesthetic motion edit, 1.9M views"></div>
+        <div class="info"><h3>Vibes & Aesthetic Motion</h3><p>High-retention storytelling, seamless cuts</p></div>
+      </article>
+      <article class="reel glass tilt">
+        <div class="media"><div class="views">1.6M views</div><div class="grade">Nostalgic film grade</div><img src="reel3.jpg" alt="Nostalgic cinema cut, 1.6M views"></div>
+        <div class="info"><h3>Nostalgic Cinema Cut</h3><p>Film-style color and tight audio sync</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:20px">
+  <div class="wrap svc">
+    <div class="head"><h2 class="wob">What I can edit for you</h2><p>Send raw footage and a reference. I handle the cut, the color and the sound.</p></div>
+    <div class="rows glass">
+      <div class="row"><h3>Reels and shorts</h3><p>Fast, high-retention edits made for Instagram, YouTube Shorts and ads.</p></div>
+      <div class="row"><h3>Color grading</h3><p>Cinematic looks and film-style grades that make footage feel finished.</p></div>
+      <div class="row"><h3>Music videos and promos</h3><p>Edits timed to the beat for artists, labels and launches.</p></div>
+      <div class="row"><h3>Audio sync and mix</h3><p>Clean sound, tight beat sync and music that fits the cut.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head"><h2 class="wob">What people say about the edits</h2><p>Comments from creators and viewers on my reels.</p></div>
+    <div class="quotes">
+      <figure class="quote glass"><blockquote>"Pehchan lungi main Hazaron, laakhon, croron mein pehchan lungi tumhari edit @ashuuu.writes_ 🔥🙌"</blockquote><figcaption class="who"><div class="av">F</div><div><b>film_x_editzzz</b><span>Verified creator</span></div></figcaption></figure>
+      <figure class="quote glass"><blockquote>"1 million likes @ashuuu.writes_ keep growing bhai ❤️"</blockquote><figcaption class="who"><div class="av">I</div><div><b>ishivtripathi</b><span>Community peer</span></div></figcaption></figure>
+      <figure class="quote glass"><blockquote>"Bhai best edit ever seen yrr hats off to your work bhai 🔥🔥🔥🔥🙌🙌"</blockquote><figcaption class="who"><div class="av">A</div><div><b>ii_.aryxn</b><span>Video editor</span></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="cta glass">
+      <h2 class="wob">Ready to make your next reel stand out?</h2>
+      <p>Open for paid video editing, brand collaborations and promotional work. Tap the button and your message is ready to send on Instagram.</p>
+      <div class="btns">
+        <a href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener" class="btn btn-main hire">Message on Instagram</a>
+        <a href="mailto:ashuuuwrites01@gmail.com?subject=Video%20edit%20request&body=Hi%20Ashutosh%2C%0A%0AI%20saw%20your%20portfolio%20and%20want%20a%20video%20edited.%20Here%20are%20the%20details%3A%0A" class="btn btn-ghost">Send an email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><p>© 2026 <b>Ashutosh Singh</b> (@ashuuu.writes). All rights reserved.</p></div></footer>
+
+<script>
+/* Hire buttons: copy a ready message, then open the Instagram DM */
+(function(){
+  var MSG="Hi Ashutosh! I saw your portfolio and I want to get a video edited. Can we talk about my project?",toast=document.getElementById("toast"),tm;
+  function show(s){toast.textContent=s;toast.classList.add("on");clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove("on")},5000)}
+  document.querySelectorAll(".hire").forEach(function(a){a.addEventListener("click",function(){
+    var ok=function(){show("Message copied. Paste it in the Instagram chat and press send.")};
+    try{navigator.clipboard.writeText(MSG).then(ok,function(){show("Instagram chat is opening. Say hi and tell me about your edit.")})}
+    catch(e){show("Instagram chat is opening. Say hi and tell me about your edit.")}
+  })});
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!reduce)document.querySelectorAll(".tilt").forEach(function(c){
+  c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="rotateX("+(-y*6)+"deg) rotateY("+(x*8)+"deg) translateY(-5px)"});
+  c.addEventListener("mouseleave",function(){c.style.transform=""});
+});
+if(!window.THREE)return;
+var canvas=document.getElementById("sea"),renderer;
+try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true})}catch(e){return}
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));
+renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+var PX=renderer.getPixelRatio(),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(55,1,.5,500),TAN=Math.tan(27.5*Math.PI/180);
+var SUN=new THREE.Vector3(.6,.45,.65).normalize();
+
+/* ---------- nebula + Milky Way backdrop ---------- */
+var NS="float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}"+
+"float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}"+
+"float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.03+vec2(11.7,3.1);a*=.5;}return v;}";
+var BU={uT:{value:0},uD:{value:0},uC:{value:new THREE.Vector2()},uA:{value:.5}};
+var bg=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({uniforms:BU,depthTest:false,depthWrite:false,
+vertexShader:"varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,1.,1.);}",
+fragmentShader:"varying vec2 vUv;uniform float uT,uD,uA;uniform vec2 uC;"+NS+
+"void main(){vec2 pos=vec2(vUv.x*uA,vUv.y+uD*1.3)+uC*.02;vec2 p=pos*2.4;"+
+"float f=fbm(p+vec2(uT*.004,0.));float f2=fbm(p*2.1+f*1.7+4.);vec3 col=vec3(.004,.006,.02);"+
+"col+=mix(vec3(.10,.04,.30),vec3(.55,.12,.60),f2)*pow(f,2.4)*1.5;"+
+"col+=vec3(.03,.14,.40)*pow(fbm(p*.7+9.),3.)*1.9;"+
+"float dist=dot(pos-vec2(.3,.5),normalize(vec2(1.,.6)));float band=exp(-dist*dist*5.);float lane=smoothstep(.5,.78,fbm(p*3.2+2.));"+
+"col+=mix(vec3(.45,.38,.75),vec3(1.,.82,.6),band*band)*band*(.25+.85*f2)*(1.-.6*lane)*.6;"+
+"col+=step(.982,h(floor(pos*320.)))*band*.7;col*=1.-.35*length(vUv-.5);gl_FragColor=vec4(min(col,vec3(1.)),1.);}"}));
+bg.renderOrder=-1;bg.frustumCulled=false;scene.add(bg);
+
+/* ---------- stars: far sphere + near parallax layer ---------- */
+function starMat(per,att){return new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+ uniforms:{uT:{value:0},uCy:{value:0},uPer:{value:per},uAtt:{value:att},uPx:{value:PX}},
+ vertexShader:"attribute float aSize,aPh;attribute vec3 aCol;uniform float uT,uCy,uPer,uAtt,uPx;varying vec3 vC;varying float vA;"+
+ "void main(){vC=aCol;vA=.55+.45*sin(uT*(.8+aPh)+aPh*30.);vec3 p=position;p.y=uCy+mod(p.y-uCy+uPer*.5,uPer)-uPer*.5;vec4 mv=modelViewMatrix*vec4(p,1.);"+
+ "gl_PointSize=aSize*uPx*(uAtt>0.?uAtt/-mv.z:1.);gl_Position=projectionMatrix*mv;}",
+ fragmentShader:"varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(vC,smoothstep(.5,0.,d)*vA);}"})}
+var COLS=[[1,1,1],[.7,.8,1],[1,.85,.7],[.85,.75,1]],seed=11;
+function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+function stars(n,sphere,sMin,sMax,mat){var pos=new Float32Array(n*3),sz=new Float32Array(n),ph=new Float32Array(n),col=new Float32Array(n*3);
+ for(var i=0;i<n;i++){
+  if(sphere){var u=rnd()*2-1,a=rnd()*6.283,r=Math.sqrt(1-u*u);pos[i*3]=r*Math.cos(a)*150;pos[i*3+1]=u*150;pos[i*3+2]=r*Math.sin(a)*150}
+  else{pos[i*3]=(rnd()-.5)*34;pos[i*3+1]=(rnd()-.5)*60;pos[i*3+2]=-(3+rnd()*45)}
+  sz[i]=sMin+rnd()*(sMax-sMin);ph[i]=rnd();var c=COLS[Math.floor(rnd()*4)];col[i*3]=c[0];col[i*3+1]=c[1];col[i*3+2]=c[2]}
+ var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.BufferAttribute(pos,3));g.setAttribute("aSize",new THREE.BufferAttribute(sz,1));g.setAttribute("aPh",new THREE.BufferAttribute(ph,1));g.setAttribute("aCol",new THREE.BufferAttribute(col,3));
+ var p=new THREE.Points(g,mat);p.frustumCulled=false;scene.add(p);return p}
+var farMat=starMat(1000,0),nearMat=starMat(60,26);
+var farStars=stars(1700,true,.8*PX,2.6*PX,farMat),nearStars=stars(420,false,1.2,3.4,nearMat);
+
+/* ---------- planets ---------- */
+function planet(r,A,B,G,s){var m=new THREE.Mesh(new THREE.SphereGeometry(r,48,32),new THREE.ShaderMaterial({
+ uniforms:{uSun:{value:SUN},uA:{value:new THREE.Vector3().fromArray(A)},uB:{value:new THREE.Vector3().fromArray(B)},uG:{value:new THREE.Vector3().fromArray(G)},uS:{value:s}},
+ vertexShader:"varying vec3 vN,vW,vP;void main(){vP=position;vN=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}",
+ fragmentShader:"uniform vec3 uSun,uA,uB,uG;uniform float uS;varying vec3 vN,vW,vP;"+NS+
+ "void main(){vec3 N=normalize(vN),V=normalize(cameraPosition-vW);float b=fbm(vec2(vP.y*.30*uS+fbm(vP.xz*.22+uS)*2.4,vP.x*.04));vec3 alb=mix(uA,uB,b);"+
+ "float lit=max(dot(N,uSun),0.);vec3 col=alb*(lit*1.2+.025);float rim=pow(1.-max(dot(N,V),0.),3.);col+=uG*rim*(.12+lit*1.3);"+
+ "gl_FragColor=vec4(col,1.);\n#include <encodings_fragment>\n}"}));scene.add(m);return m}
+var planets=[{m:planet(16,[.05,.10,.30],[.40,.16,.42],[.25,.45,1.],3),nx:.78,y:-48,z:-54,r:16},
+             {m:planet(6,[.25,.07,.03],[.75,.38,.15],[1.,.5,.2],5),nx:-.8,y:-88,z:-40,r:6}];
+
+/* ---------- lights and reflections ---------- */
+var envS=new THREE.Scene();envS.add(new THREE.Mesh(new THREE.SphereGeometry(50,24,12),new THREE.ShaderMaterial({side:THREE.BackSide,uniforms:{uSun:{value:SUN}},
+ vertexShader:"varying vec3 vD;void main(){vD=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+ fragmentShader:"uniform vec3 uSun;varying vec3 vD;void main(){vec3 d=normalize(vD);float s=max(dot(d,uSun),0.);gl_FragColor=vec4(vec3(.01,.01,.03)+vec3(.05,.04,.12)*smoothstep(-1.,1.,d.y)+vec3(1.,.9,.8)*(pow(s,30.)*3.+pow(s,4.)*.15),1.);}"})));
+scene.environment=new THREE.PMREMGenerator(renderer).fromScene(envS,0,.1,100).texture;
+var sunL=new THREE.DirectionalLight(0xfff1e0,2.4);sunL.position.copy(SUN).multiplyScalar(50);scene.add(sunL);
+scene.add(new THREE.HemisphereLight(0x6a5cff,0x120a30,.4));
+
+/* ---------- editing gear as orbiting satellites ---------- */
+function M(c,m,r){return new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r})}
+var dark=M(0x2a3142,.7,.35),silver=M(0xd3dbe6,.95,.22),black=M(0x0d0f15,.4,.45),white=M(0xf2f4f7,.1,.45),coral=M(0xff5a4e,.3,.4),filmM=M(0x1a1210,.2,.55),glass=M(0x7fd0ff,.9,.05),gold=M(0xd9a441,1,.28),panel=M(0x1b3a8a,.8,.3);
+function cyl(r,h,m){return new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,40),m)}
+function box(w,h,d,m){return new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m)}
+function at(o,x,y,z){o.position.set(x,y,z);return o}
+function wings(g,w){g.add(at(box(w,.04,1.1,panel),-(1.6+w/2),0,0),at(box(w,.04,1.1,panel),1.6+w/2,0,0),at(box(.6,.06,.1,gold),-1.5,0,0),at(box(.6,.06,.1,gold),1.5,0,0))}
+function reel(){var g=new THREE.Group();g.add(at(cyl(1.5,.1,dark),0,.35,0),at(cyl(1.5,.1,dark),0,-.35,0),cyl(1.25,.6,filmM),cyl(.4,.9,silver));
+ for(var i=0;i<6;i++){var a=i/6*Math.PI*2;g.add(at(cyl(.3,.12,black),Math.cos(a)*.85,.36,Math.sin(a)*.85),at(cyl(.3,.12,black),Math.cos(a)*.85,-.36,Math.sin(a)*.85))}return g}
+function clapper(){var g=new THREE.Group();g.add(box(3.2,.18,2.1,black));
+ for(var i=0;i<3;i++)g.add(at(box(2.6,.02,.08,white),0,.1,-.2+i*.5));
+ var bar=new THREE.Group();bar.add(at(box(3.2,.18,.5,black),0,0,.25));
+ for(var j=0;j<6;j++){var s=box(.22,.2,.5,white);s.position.set(-1.3+j*.52,0,.25);s.rotation.y=.45;bar.add(s)}
+ bar.position.set(0,.16,-1.0);bar.rotation.x=-.4;g.add(bar);return g}
+function play(){var g=new THREE.Group();g.add(cyl(1.4,.3,coral));
+ var sh=new THREE.Shape();sh.moveTo(-.45,-.6);sh.lineTo(-.45,.6);sh.lineTo(.7,0);sh.closePath();
+ var t=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:.12,bevelEnabled:false}),white);t.rotation.x=-Math.PI/2;t.position.y=.15;g.add(t);wings(g,1.6);return g}
+var stripTex=(function(){var c=document.createElement("canvas");c.width=1024;c.height=128;var x=c.getContext("2d");x.fillStyle="#0b0d12";x.fillRect(0,0,1024,128);
+ x.fillStyle="#d9dee6";for(var i=0;i<1024;i+=32){x.fillRect(i+8,6,16,12);x.fillRect(i+8,110,16,12)}
+ var P=[["#1f6f8b","#e8a05a"],["#2a3d66","#f2c48d"],["#0f4c5c","#9fd4d1"],["#52305e","#e98b6b"]];
+ for(var f=0;f<7;f++){var gr=x.createLinearGradient(f*146,25,f*146+130,103),p=P[f%4];gr.addColorStop(0,p[0]);gr.addColorStop(1,p[1]);x.fillStyle=gr;x.fillRect(f*146+8,25,130,78)}
+ var t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t})();
+function strip(){return new THREE.Mesh(new THREE.BoxGeometry(9,.05,1.25),[black,black,new THREE.MeshStandardMaterial({map:stripTex,roughness:.35,metalness:.1}),black,black,black])}
+function lens(){var g=new THREE.Group(),b=new THREE.Group();b.add(cyl(.9,1.8,black),at(new THREE.Mesh(new THREE.TorusGeometry(.92,.07,12,40),silver),0,.5,0),at(new THREE.Mesh(new THREE.TorusGeometry(.92,.07,12,40),silver),0,-.2,0),at(cyl(.72,.06,glass),0,.92,0));
+ b.children[1].rotation.x=b.children[2].rotation.x=Math.PI/2;b.rotation.z=Math.PI/2;g.add(b);wings(g,1.4);return g}
+
+var kinds=[[reel,1.1],[clapper,1.1],[play,.9],[strip,.9],[lens,1]],objs=[],N=24,YR=100;
+for(var i=0;i<N;i++){var k=kinds[i%5],g=k[0]();scene.add(g);g.rotation.set(rnd()*6,rnd()*6,rnd()*6);
+ var bc=new THREE.Mesh(new THREE.SphereGeometry(.16,8,8),new THREE.MeshBasicMaterial({color:i%2?0xff4a4a:0x4aff8a,transparent:true}));bc.position.set(0,.55,0);g.add(bc);
+ objs.push({g:g,b:bc,k:k[1],y0:-3-i*(YR-6)/N+(rnd()-.5)*1.5,rf:.55+rnd()*.6,Rz:5+rnd()*9,a:rnd()*6.28,w:(.07+rnd()*.12)*(rnd()>.5?1:-1),ya:.4+rnd()*1.4,p:rnd()*6.28,rx:(rnd()-.5)*.4,ry:(rnd()-.5)*.4,rz:(rnd()-.5)*.3,Rx:5})}
+
+/* ---------- tilt / pointer ---------- */
+var tgt={x:0,y:0},tilt={x:0,y:0},t=0,spd=reduce?.3:1,cl=function(v){return Math.max(-1,Math.min(1,v))};
+function onOri(e){if(e.gamma==null||reduce)return;tgt.x=cl(e.gamma/28);tgt.y=cl((e.beta-45)/28)}
+if(!reduce)addEventListener("pointermove",function(e){if(e.pointerType==="touch")return;tgt.x=(e.clientX/innerWidth-.5)*2;tgt.y=(e.clientY/innerHeight-.5)*2});
+var btn=document.getElementById("tiltBtn");
+if(typeof DeviceOrientationEvent!=="undefined"&&typeof DeviceOrientationEvent.requestPermission==="function"&&!reduce){
+ btn.style.display="block";btn.onclick=function(){DeviceOrientationEvent.requestPermission().then(function(s){if(s==="granted")addEventListener("deviceorientation",onOri);btn.style.display="none"}).catch(function(){btn.style.display="none"})}
+}else addEventListener("deviceorientation",onOri);
+
+/* ---------- shooting stars on fast scroll ---------- */
+var fc=document.getElementById("fx"),fx=fc.getContext("2d"),mets=[],W=1,H=1,D2=1;
+function spawnMet(){var a=2.45+Math.random()*.45,v=17+Math.random()*13;mets.push({x:Math.random()*W*1.2,y:-40-Math.random()*H*.25,vx:Math.cos(a)*v,vy:Math.sin(a)*v,v:v,len:150+Math.random()*170})}
+function drawMets(dt){fx.setTransform(D2,0,0,D2,0,0);fx.clearRect(0,0,W,H);var s=dt*60;
+ for(var i=mets.length-1;i>=0;i--){var m=mets[i];m.x+=m.vx*s;m.y+=m.vy*s;
+  if(m.x<-320||m.y>H+320){mets.splice(i,1);continue}
+  var tx=m.x-m.vx/m.v*m.len,ty=m.y-m.vy/m.v*m.len,g=fx.createLinearGradient(m.x,m.y,tx,ty);
+  g.addColorStop(0,"rgba(255,255,255,.95)");g.addColorStop(.25,"rgba(190,170,255,.45)");g.addColorStop(1,"rgba(120,100,255,0)");
+  fx.strokeStyle=g;fx.lineWidth=2;fx.lineCap="round";fx.beginPath();fx.moveTo(m.x,m.y);fx.lineTo(tx,ty);fx.stroke();
+  var r=fx.createRadialGradient(m.x,m.y,0,m.x,m.y,9);r.addColorStop(0,"rgba(255,255,255,.9)");r.addColorStop(1,"rgba(255,255,255,0)");fx.fillStyle=r;fx.beginPath();fx.arc(m.x,m.y,9,0,6.283);fx.fill()}}
+
+function resize(){W=innerWidth;H=innerHeight;renderer.setSize(W,H,false);camera.aspect=W/H;camera.updateProjectionMatrix();BU.uA.value=W/H;
+ D2=Math.min(devicePixelRatio,2);fc.width=W*D2;fc.height=H*D2;
+ var m=Math.min(1,Math.max(.5,W/H*1.3)),hw=TAN*24*camera.aspect;
+ objs.forEach(function(o){o.g.scale.setScalar(o.k*m);o.Rx=o.rf*hw});
+ planets.forEach(function(p){var s=Math.min(1,Math.max(.55,W/H*1.5));p.m.scale.setScalar(s);p.m.position.set(p.nx*TAN*-p.z*camera.aspect,p.y,p.z)})}
+addEventListener("resize",resize);resize();
+
+/* ---------- main loop ---------- */
+var last=performance.now(),sp=0,lastY=scrollY,cur={x:0,y:0};
+function frame(now){
+ var dt=Math.min((now-last)/1000,.05);last=now;t+=dt*spd;BU.uT.value=t;farMat.uniforms.uT.value=nearMat.uniforms.uT.value=t;
+ tilt.x+=(tgt.x-tilt.x)*.06;tilt.y+=(tgt.y-tilt.y)*.06;
+ BU.uC.value.x+=tilt.x*dt*4;BU.uC.value.y+=tilt.y*dt*4;
+ var max=Math.max(1,document.documentElement.scrollHeight-innerHeight),dy=scrollY-lastY;lastY=scrollY;
+ sp+=(scrollY/max-sp)*.08;var cy=-sp*YR;BU.uD.value=sp;
+ camera.position.set(tilt.x*.7,cy,0);camera.up.set(-tilt.x*.03,1,0);camera.lookAt(tilt.x*1.2,cy-tilt.y*.5,-24);
+ farStars.position.copy(camera.position);farStars.rotation.set(sp*.6+tilt.y*.04,t*.004+tilt.x*.06,0);
+ nearMat.uniforms.uCy.value=cy;
+ for(var i=0;i<N;i++){var o=objs[i];o.a+=o.w*dt*spd;
+  var z=-24+o.Rz*Math.sin(o.a);
+  o.g.position.set(o.Rx*Math.cos(o.a)+tilt.x*-z*.03,o.y0+o.ya*Math.sin(o.a+o.p)+Math.sin(t*.3+o.p)*.3,z);
+  o.g.rotation.x+=o.rx*dt*spd;o.g.rotation.y+=o.ry*dt*spd;o.g.rotation.z+=o.rz*dt*spd;
+  o.b.material.opacity=Math.sin(t*3+o.p*3)>.55?1:.12}
+ renderer.render(scene,camera);
+ if(!reduce){var a=Math.abs(dy);
+  if(a>14&&mets.length<7&&Math.random()<Math.min(.5,a/50))spawnMet();
+  if(Math.random()<dt/10&&mets.length<3)spawnMet();
+  drawMets(dt)}
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashutosh Singh (@ashuuu.writes) — Video Editor & Colorist</title>
+<meta name="description" content="Portfolio of Ashutosh Singh (ashuuu.writes), video editor and colorist. Reels, music videos and promos.">
+<meta property="og:title" content="Ashutosh Singh — Video Editor & Colorist">
+<meta property="og:description" content="Cinematic edits and color grading that hold attention. Open for paid work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-size='20' font-family='serif' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbfa;--ink:#141414;--soft:#62625e;--line:#deded9;--serif:"Libre Caslon Display",Georgia,serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Karla,system-ui,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.wrap{width:min(1080px,88%);margin:auto}
+h1,h2,h3,.num{font-family:var(--serif);font-weight:400;line-height:1.12}
+h2{font-size:clamp(32px,5vw,48px);margin-bottom:40px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:26px;padding-bottom:26px}
+.brand{font:22px var(--serif)}
+.links{display:flex;gap:26px;font-size:15px;color:var(--soft)}
+.links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:64px;align-items:end;padding:56px 0 88px}
+h1{font-size:clamp(46px,8vw,96px);letter-spacing:-.02em;margin-bottom:28px}
+.lead{max-width:46ch;color:var(--soft);font-size:18px;margin-bottom:34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 28px;border:1px solid var(--ink);font-weight:700;transition:background .25s,color .25s}
+.btn.solid,.btn:hover{background:var(--ink);color:#fff}
+.btn.solid:hover{background:transparent;color:var(--ink)}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding:36px 0;text-align:center}
+.num{font-size:clamp(30px,5vw,52px)}
+.stats p{color:var(--soft);font-size:14px}
+.brands{background:#000;color:#aaa;text-align:center;padding:52px 0}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:40px;margin-top:30px}
+.logo{position:relative;isolation:isolate}
+.logo::before{content:"";position:absolute;inset:-18px -22px;background:radial-gradient(closest-side,var(--g),transparent);z-index:-1}
+.logo img{height:46px;width:auto;mix-blend-mode:lighten}
+.logo.zee img{height:60px}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.frame{aspect-ratio:9/14;background:#000;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.reel:hover img{transform:scale(1.04)}
+.reel h3{font-size:24px;margin-top:16px}
+.reel p{color:var(--soft);font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.row h3{font-size:27px}
+.row p{color:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+blockquote{font:21px/1.45 var(--serif);margin-bottom:16px}
+figcaption{color:var(--soft);font-size:14px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(38px,6.5vw,72px)}
+.cta .btns{justify-content:center}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 0 40px}
+/* timeline: scroll position shown like an editing timeline */
+.tl{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:14px;padding:12px 6% calc(12px + env(safe-area-inset-bottom));background:#000;color:#fff;font-size:13px;font-variant-numeric:tabular-nums}
+.track{position:relative;flex:1;height:22px;cursor:pointer;background:repeating-linear-gradient(90deg,#555 0 1px,transparent 1px 12px);touch-action:none}
+.head{position:absolute;top:-4px;bottom:-4px;left:0;width:2px;background:#ff4438}
+/* opening: cinema bars */
+.bar{position:fixed;left:0;right:0;height:50%;background:#000;z-index:50;pointer-events:none;animation:open 1.3s .3s cubic-bezier(.7,0,.2,1) forwards}
+.bar.t{top:0;--to:-101%}.bar.b{bottom:0;--to:101%}
+@keyframes open{to{transform:translateY(var(--to));visibility:hidden}}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);width:max-content;max-width:90%;background:var(--ink);color:#fff;padding:12px 20px;z-index:30;opacity:0;pointer-events:none;transition:opacity .3s}
+.toast.on{opacity:1}
+@media(max-width:800px){
+ .hero,.reels,.quotes,.row{grid-template-columns:1fr}
+ .hero{gap:40px;padding-top:24px}
+ .reels{gap:44px}
+ .row{gap:6px}
+ section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){.bar{display:none}*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar t"></div><div class="bar b"></div>
+
+<nav class="wrap">
+ <a href="#" class="brand">Ashutosh Singh</a>
+ <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="wrap hero">
+ <div>
+  <h1>Video editing that feels like cinema.</h1>
+  <p class="lead">I’m Ashutosh Singh (@ashuuu.writes), a video editor and colorist. I cut reels, music videos and promos for labels, brands and Instagram creators.</p>
+  <div class="btns">
+   <a class="btn solid hire" href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener">Hire me</a>
+   <a class="btn" href="#work">See my work</a>
+  </div>
+ </div>
+ <img class="photo" src="1000435956.jpg" alt="Ashutosh Singh">
+</header>
+
+<div class="wrap stats">
+ <div><div class="num">30M+</div><p>Total views</p></div>
+ <div><div class="num">5+</div><p>Years of experience</p></div>
+ <div><div class="num">1000+</div><p>Projects delivered</p></div>
+</div>
+
+<div class="brands">
+ <div class="wrap">
+  <p>Work and collaborations with</p>
+  <div class="logos">
+   <span class="logo" style="--g:rgba(229,9,20,.45)"><img src="netflix.jpg" alt="Netflix"></span>
+   <span class="logo" style="--g:rgba(30,215,96,.4)"><img src="spotify.jpg" alt="Spotify"></span>
+   <span class="logo" style="--g:rgba(255,50,50,.4)"><img src="tseries.jpg" alt="T-Series"></span>
+   <span class="logo" style="--g:rgba(0,168,225,.45)"><img src="amazon.jpg" alt="Amazon Prime"></span>
+   <span class="logo zee" style="--g:rgba(160,90,255,.45)"><img src="zeemusic.jpg" alt="Zee Music"></span>
+  </div>
+ </div>
+</div>
+
+<section id="work" style="border:0">
+ <div class="wrap">
+  <h2>Selected reels</h2>
+  <!-- Replace each href with that reel's own Instagram link -->
+  <div class="reels">
+   <a class="reel" href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><div class="frame"><img src="reel1.jpg" alt="Cinematic romance edit" loading="lazy"></div><h3>Cinematic Romance</h3><p>15.6M views. Rec.709 grade, LUT v4.</p></a>
+   <a class="reel" href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><div class="frame"><img src="reel2.jpg" alt="Vibes and aesthetic motion edit" loading="lazy"></div><h3>Vibes and Motion</h3><p>1.9M views. Mood grade, seamless cuts.</p></a>
+   <a class="reel" href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><div class="frame"><img src="reel3.jpg" alt="Nostalgic cinema cut" loading="lazy"></div><h3>Nostalgic Cinema</h3><p>1.6M views. Film grade, tight audio sync.</p></a>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <h2>What I can edit for you</h2>
+  <div class="row"><h3>Reels and shorts</h3><p>Fast, high-retention edits for Instagram, YouTube Shorts and ads.</p></div>
+  <div class="row"><h3>Color grading</h3><p>Cinematic, film-style looks that make footage feel finished.</p></div>
+  <div class="row"><h3>Music videos and promos</h3><p>Edits timed to the beat for artists, labels and launches.</p></div>
+  <div class="row"><h3>Audio sync and mix</h3><p>Clean sound and music that fits the cut.</p></div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <h2>Comments on my reels</h2>
+  <div class="quotes">
+   <figure><blockquote>“Pehchan lungi main Hazaron, laakhon, croron mein pehchan lungi tumhari edit @ashuuu.writes_ 🔥🙌”</blockquote><figcaption>film_x_editzzz</figcaption></figure>
+   <figure><blockquote>“1 million likes @ashuuu.writes_ keep growing bhai ❤️”</blockquote><figcaption>ishivtripathi</figcaption></figure>
+   <figure><blockquote>“Bhai best edit ever seen yrr hats off to your work bhai 🔥🔥🔥🔥🙌🙌”</blockquote><figcaption>ii_.aryxn</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="cta">
+ <div class="wrap">
+  <h2>Your footage, finished.</h2>
+  <div class="btns">
+   <a class="btn solid hire" href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener">Message on Instagram</a>
+   <a class="btn" href="mailto:ashuuuwrites01@gmail.com?subject=Video%20edit%20request">Send an email</a>
+  </div>
+ </div>
+</section>
+
+<footer>© 2026 Ashutosh Singh (@ashuuu.writes)</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="tl"><span id="tc">00:00:00</span><div class="track" id="track" aria-hidden="true"><div class="head" id="head"></div></div><span>01:00:00</span></div>
+
+<script>
+var head=document.getElementById("head"),tc=document.getElementById("tc"),track=document.getElementById("track"),toast=document.getElementById("toast"),tm;
+function max(){return Math.max(1,document.documentElement.scrollHeight-innerHeight)}
+function pad(n){return String(n).padStart(2,"0")}
+function update(){
+  var p=Math.min(1,Math.max(0,scrollY/max())),f=Math.round(p*1440); /* 60s at 24fps */
+  head.style.left=p*100+"%";
+  tc.textContent=pad(Math.floor(f/1440))+":"+pad(Math.floor(f/24)%60)+":"+pad(f%24);
+}
+function scrub(e){var r=track.getBoundingClientRect();scrollTo({top:(e.clientX-r.left)/r.width*max(),behavior:"instant"})}
+track.addEventListener("pointerdown",function(e){track.setPointerCapture(e.pointerId);scrub(e)});
+track.addEventListener("pointermove",function(e){if(track.hasPointerCapture(e.pointerId))scrub(e)});
+addEventListener("scroll",update,{passive:true});addEventListener("resize",update);update();
+
+document.querySelectorAll(".hire").forEach(function(a){a.addEventListener("click",function(){
+  if(!navigator.clipboard)return;
+  navigator.clipboard.writeText("Hi Ashutosh! I saw your portfolio and I want to get a video edited.").then(function(){
+    toast.textContent="Message copied. Paste it in the Instagram chat.";toast.classList.add("on");
+    clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove("on")},9000);
+  },function(){});
+})});
+</script>
+</body>
+</html>

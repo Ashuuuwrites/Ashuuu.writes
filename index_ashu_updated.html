@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111b">
+  <meta name="description" content="Ashutosh Singh — video editor and colorist. Cinematic reels, music videos and promos.">
+  <title>Ashutosh Singh — Video Editor &amp; Colorist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111b;--panel:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--text:#f4f6f8;--muted:#aab7c4;--accent:#8ce5d1;--accent2:#8aa8ff;--max:1180px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{min-width:320px;background:var(--bg);color:var(--text);font:16px/1.65 'DM Sans',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 12% 8%,#183d58 0,transparent 42%),radial-gradient(ellipse at 88% 38%,#18234c 0,transparent 38%),linear-gradient(145deg,#07111b,#091521 55%,#080d19)}
+    a{color:inherit;text-decoration:none}button{font:inherit}
+    .noise{position:fixed;inset:0;z-index:10;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+    .container{width:min(var(--max),90%);margin-inline:auto}
+    .topbar{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(var(--max),92%);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:11px 16px;border:1px solid var(--line);border-radius:18px;background:rgba(7,17,27,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 12px 45px #0003}
+    .brand{font-size:21px;font-weight:700;letter-spacing:-1px;white-space:nowrap}.brand span{color:var(--accent)}
+    nav{display:flex;align-items:center;gap:clamp(12px,2.5vw,30px);font-size:13px;color:#c1ccd6}nav a{transition:color .2s}nav a:hover{color:var(--accent)}
+    .pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:11px 19px;font-size:13px;font-weight:700;background:rgba(255,255,255,.06);transition:transform .25s,border-color .25s,background .25s;will-change:transform}
+    .pill:hover{transform:translateY(-3px);border-color:#8ce5d188;background:#8ce5d11a}.pill.primary{background:var(--accent);color:#071a1b;border-color:transparent}
+    .hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:150px 0 100px;isolation:isolate;overflow:hidden}
+    .hero-glow{position:absolute;z-index:-1;width:min(72vw,800px);aspect-ratio:1;border-radius:50%;left:50%;top:45%;transform:translate(-50%,-50%);background:radial-gradient(circle,#4f8caa30 0, #4c64a522 36%,transparent 70%);filter:blur(12px);animation:breathe 8s ease-in-out infinite alternate}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5vw}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:28px;height:1px;background:currentColor}
+    h1,h2{font-family:'Playfair Display',serif;font-weight:500;letter-spacing:-.045em}h1{font-size:clamp(56px,8.5vw,112px);line-height:.99;margin:22px 0}h1 em{color:var(--accent);font-weight:500}.intro{max-width:540px;color:var(--muted);font-size:clamp(15px,1.5vw,18px)}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .hero-art{position:relative;min-height:440px;display:grid;place-items:center;perspective:1000px}
+    .glass-orb{position:relative;width:min(34vw,390px);aspect-ratio:1;border-radius:42% 58% 56% 44%/43% 42% 58% 57%;background:radial-gradient(circle at 30% 25%,#f4ffff 0,#9be6df 7%,#4d91a9 27%,#243c70 56%,#111a35 78%);box-shadow:inset -28px -30px 65px #030915aa,inset 18px 16px 38px #ffffff55,0 0 100px #6acbc833;transform:rotate(-18deg);animation:float 8s ease-in-out infinite;will-change:transform}
+    .glass-orb:before,.glass-orb:after{content:"";position:absolute;inset:-13%;border:1px solid #b5e9e955;border-radius:50%;transform:rotateX(68deg) rotateZ(-28deg)}.glass-orb:after{inset:-23%;transform:rotateX(68deg) rotateZ(34deg);border-color:#a9baff44}
+    .orbit-label{position:absolute;right:0;bottom:8%;padding:15px 19px;border:1px solid var(--line);border-radius:16px;background:#101e2ac9;backdrop-filter:blur(12px);font-size:12px;color:var(--muted);box-shadow:0 18px 45px #0004}.orbit-label strong{display:block;color:#fff;font-size:17px}
+    section.content{padding:110px 0} .section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:34px}.kicker{color:var(--accent);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}h2{font-size:clamp(39px,6vw,70px);line-height:1.05;margin-top:8px}.sub{max-width:420px;color:var(--muted);font-size:14px}
+    .reel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;perspective:1200px}
+    .reel-card{position:relative;display:block;min-width:0;overflow:hidden;border-radius:22px;border:1px solid var(--line);background:linear-gradient(145deg,#172b3a,#101a2a);box-shadow:0 18px 45px #0003;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.75,.25,1),border-color .35s,box-shadow .35s;will-change:transform}
+    .reel-card:hover{border-color:#8ce5d177;box-shadow:0 28px 65px #0006,0 0 35px #8ce5d111}
+    .reel-visual{position:relative;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 35%,var(--glow),transparent 58%),linear-gradient(155deg,#203c50,#101827 70%)}
+    .reel-visual:before{content:"";position:absolute;width:70%;aspect-ratio:1;border:1px solid #ffffff27;border-radius:50%;box-shadow:0 0 0 22px #ffffff08,0 0 0 45px #ffffff05;transform:rotateX(65deg) rotateZ(-25deg)}
+    .reel-number{position:absolute;top:18px;left:18px;font-size:11px;letter-spacing:.15em;color:#ffffff9c}
+    .play{position:relative;z-index:1;width:68px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;padding-left:4px;border:1px solid #ffffff9c;background:#ffffff20;backdrop-filter:blur(12px);box-shadow:0 12px 35px #0004;transition:transform .25s,background .25s}.reel-card:hover .play{transform:scale(1.12);background:#8ce5d1;color:#071a1b}
+    .play svg{width:19px;height:19px;fill:currentColor}
+    .reel-info{padding:20px 20px 22px}.reel-info small{color:var(--accent);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.reel-info h3{font-size:19px;margin:5px 0 3px}.reel-info p{color:var(--muted);font-size:13px}
+    .statement{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(110deg,#112333aa,#182a45aa);padding:90px 0;text-align:center}.statement:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#8ce5d10d;filter:blur(35px);left:50%;top:50%;transform:translate(-50%,-50%)}.statement-inner{position:relative}.statement h2{font-size:clamp(42px,7vw,84px)}.statement h2 em{color:var(--accent)}.statement p{color:var(--muted);margin-top:16px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.service{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--panel);transition:transform .3s,border-color .3s}.service:hover{transform:translateY(-7px);border-color:#8ce5d166}.service b{font-size:16px}.service p{margin-top:8px;color:var(--muted);font-size:13px}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;border-top:1px solid var(--line);background:linear-gradient(180deg,#ffffff08,transparent);border-radius:0 0 16px 16px}.step span{font-size:12px;color:var(--accent);letter-spacing:.15em}.step h3{margin:10px 0 5px;font-size:18px}.step p{color:var(--muted);font-size:13px}
+    .wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.quote{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:#dce5eb;font-size:14px}.quote cite{display:block;margin-top:15px;color:var(--accent);font-size:12px;font-style:normal}
+    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:clamp(26px,5vw,54px);border:1px solid #8ce5d144;border-radius:25px;background:radial-gradient(ellipse at 90% 0,#8ce5d11a,transparent 55%),#ffffff08}.contact-box p{color:var(--muted);max-width:500px;margin-top:10px}
+    footer{padding:35px 0 45px;color:#83919e;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-18deg)}50%{transform:translateY(-18px) rotate(-8deg)}}@keyframes breathe{to{transform:translate(-50%,-50%) scale(1.15);opacity:.7}}
+    @media(max-width:760px){.topbar{top:8px;padding:9px 12px;width:94%;gap:10px}.brand{font-size:18px}nav{gap:12px;font-size:11px}.topbar>.pill{padding:8px 12px;font-size:11px}.hero{padding:125px 0 65px;min-height:unset}.hero-grid{grid-template-columns:1fr;gap:15px}.hero-copy{text-align:center}.eyebrow{justify-content:center}h1{font-size:clamp(52px,13vw,82px);margin:17px 0}.intro{margin:auto}.hero-actions{justify-content:center}.hero-art{min-height:270px}.glass-orb{width:min(54vw,270px)}.orbit-label{right:5%;bottom:0}.content{padding:75px 0!important}.section-head{display:block}.sub{margin-top:14px}.reel-grid{gap:12px}.reel-card{border-radius:16px}.reel-info{padding:13px}.reel-info h3{font-size:15px}.reel-info p{font-size:11px}.play{width:52px}.services,.process,.wall{grid-template-columns:1fr}.service{padding:21px}.contact-box{align-items:flex-start;flex-direction:column}.statement{padding:70px 0}}
+    @media(max-width:420px){nav{gap:8px;font-size:10px}.topbar>.pill{display:none}.reel-grid{grid-template-columns:1fr;gap:16px}.reel-visual{aspect-ratio:16/10}.reel-info{padding:16px}.hero-art{min-height:230px}}
+    @media(hover:none){.reel-card:hover,.service:hover,.pill:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.glass-orb{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">Ashuuu<span>®</span></a>
+    <nav aria-label="Main navigation"><a href="#reels">Reels</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+    <a class="pill primary" href="#contact">Hire me ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Video editor · Colorist</span>
+          <h1>Where footage<br>rises into <em>cinema.</em></h1>
+          <p class="intro">I’m Ashutosh Singh. I craft cinematic reels, music videos and promos with emotion, rhythm and a distinctive visual feel.</p>
+          <div class="hero-actions"><a class="pill primary" href="#reels">Explore my work ↘</a><a class="pill" href="https://www.instagram.com/ashuuu.writes/" target="_blank" rel="noopener">Instagram ↗</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="glass-orb"></div><div class="orbit-label"><strong>Frames with feeling.</strong>Stories that stay.</div></div>
+      </div>
+    </section>
+
+    <section class="content" id="reels">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="kicker">A few stories I’ve shaped</span><h2>Selected reels.</h2></div><p class="sub">Three edits. Three different moods. Tap any card to watch the original Instagram reel.</p></div>
+        <div class="reel-grid">
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/CtzASYvAmGZ/?knvt=MWNtOGx2aGR3d2J5YQ==" target="_blank" rel="noopener noreferrer" aria-label="Watch Shraddha Kapoor edit on Instagram">
+            <div class="reel-visual" style="--glow:#c77b9b"><span class="reel-number">REEL 01 / CINEMATIC</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+            <div class="reel-info"><small>Romance · Cinematic</small><h3>Shraddha Kapoor</h3><p>Watch on Instagram ↗</p></div>
+          </a>
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/C45t0QMShai/?gwpx=OGFsdm9iZXVnY2N1" target="_blank" rel="noopener noreferrer" aria-label="Watch Always Man edit on Instagram">
+            <div class="reel-visual" style="--glow:#d4a45e"><span class="reel-number">REEL 02 / VIBE</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+            <div class="reel-info"><small>Visual rhythm · Edit</small><h3>Always Man</h3><p>Watch on Instagram ↗</p></div>
+          </a>
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/C1pIT4XvbAV/?fqnt=eTNtbjJ0a3JmZGc4" target="_blank" rel="noopener noreferrer" aria-label="Watch Sushant right person edit on Instagram">
+            <div class="reel-visual" style="--glow:#6b9fc4"><span class="reel-number">REEL 03 / EMOTION</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+            <div class="reel-info"><small>Emotional · Storytelling</small><h3>Sushant — Right Person</h3><p>Watch on Instagram ↗</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement" id="work"><div class="container statement-inner reveal"><span class="kicker">The craft</span><h2>Not just an edit.<br><em>A feeling.</em></h2><p>Every frame has a purpose. Every cut has a rhythm.</p></div></section>
+
+    <section class="content"><div class="container"><div class="section-head reveal"><div><span class="kicker">What I create</span><h2>Made to move.</h2></div><p class="sub">From the first frame to the final grade, I focus on making every second count.</p></div>
+      <div class="services"><article class="service reveal"><b>01 — Cinematic reels</b><p>Short-form edits with a strong opening, clean pacing and a memorable finish.</p></article><article class="service reveal"><b>02 — Music videos</b><p>Beat-synced storytelling, transitions and visual flow built around the track.</p></article><article class="service reveal"><b>03 — Color &amp; promos</b><p>Polished color, mood and promotional edits for creators and brands.</p></article></div>
+    </div></section>
+
+    <section class="content" id="process"><div class="container"><div class="section-head reveal"><div><span class="kicker">Simple &amp; collaborative</span><h2>How we work.</h2></div><p class="sub">A clear process from your first message to the final delivery.</p></div>
+      <div class="process"><article class="step reveal"><span>STEP 01</span><h3>Send your brief</h3><p>Share your footage, reference reel and where the video will be posted.</p></article><article class="step reveal"><span>STEP 02</span><h3>First cut</h3><p>I edit, grade and sync the sound to bring your idea together.</p></article><article class="step reveal"><span>STEP 03</span><h3>Feedback &amp; delivery</h3><p>You share your changes and receive the final export.</p></article></div>
+    </div></section>
+
+    <section class="content"><div class="container"><div class="section-head reveal"><div><span class="kicker">Kind words</span><h2>Community wall.</h2></div></div>
+      <div class="wall"><blockquote class="quote reveal">“Pehchan lungi main hazaron, laakhon, croron mein pehchan lungi tumhari edit” 🔥🙌<cite>— film_x_editzzz</cite></blockquote><blockquote class="quote reveal">“1 million likes @ashuuu.writes_ keep growing bhai” ❤️<cite>— ishivtripathi</cite></blockquote><blockquote class="quote reveal">“Bhai best edit ever seen yrr hats off to your work bhai” 🔥🙌<cite>— ii_.aryxn</cite></blockquote></div>
+    </div></section>
+
+    <section class="content" id="contact"><div class="container"><div class="contact-box reveal"><div><span class="kicker">Have a project in mind?</span><h2>Let’s create<br>something <em>great.</em></h2><p>For collaborations, brand projects and editing enquiries, send me a message with your idea.</p></div><div class="hero-actions"><a class="pill primary" href="mailto:ashuuuwrites01@gmail.com?subject=Project%20Enquiry">Start a project ↗</a><a class="pill" href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener">DM on Instagram ↗</a></div></div></div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© 2026 Ashutosh Singh · @ashuuu.writes</span><span>Designed with intention. Built for motion.</span></div></footer>
+
+  <script>
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); obs.unobserve(entry.target); } });
+        }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+        revealItems.forEach(item => observer.observe(item));
+      } else revealItems.forEach(item => item.classList.add('visible'));
+
+      // Lightweight 3D tilt is enabled only for mouse/trackpad devices.
+      if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.querySelectorAll('.reel-card').forEach(card => {
+          card.addEventListener('pointermove', event => {
+            const rect = card.getBoundingClientRect();
+            const x = (event.clientX - rect.left) / rect.width - 0.5;
+            const y = (event.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`;
+          }, { passive: true });
+          card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

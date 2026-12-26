@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashutosh Singh — Video Editor & Colorist</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#08070f;color:#fff;font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.12;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;padding:18px 5%;background:linear-gradient(#08070f,transparent)}
+header nav{display:flex;gap:18px;font-size:14px}
+section{min-height:80vh;padding:90px 5%;display:flex;flex-direction:column;justify-content:center}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95}
+h1{font-size:clamp(64px,18vw,250px);text-align:center}
+h1 span{display:block;color:#ff6a1a}
+h2{font-size:clamp(42px,8vw,96px);margin-bottom:28px}
+.hero{min-height:100vh;align-items:center;background:radial-gradient(60% 55% at 50% 45%,#3b2bbd99,transparent)}
+.badge{border:1px solid #fff4;border-radius:99px;padding:6px 16px;font-size:13px;margin:26px 0 16px}
+.btn{display:inline-block;background:#ff6a1a;color:#120600;font-weight:600;border:0;border-radius:99px;padding:13px 28px}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0;scrollbar-width:none;cursor:grab;perspective:900px}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.card{flex:0 0 min(290px,72%);scroll-snap-align:start}
+.card img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:18px;pointer-events:none;box-shadow:0 20px 50px #0009}
+.covers .card{transform:translateY(calc((1 - var(--p,1))*90px)) rotateX(calc((1 - var(--p,1))*28deg));opacity:calc(.25 + var(--p,1)*.75)}
+.sleeve{flex-basis:min(260px,70%)}
+.sleeve img{aspect-ratio:1;border-radius:6px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid #fff5;background:none;color:#fff}
+.chapter{align-items:center;text-align:center;min-height:100vh}
+#orb{width:min(320px,70vw);aspect-ratio:1;margin-bottom:40px;border-radius:42% 58% 63% 37%/41% 44% 56% 59%;background:radial-gradient(circle at 32% 28%,#fff,hsl(var(--h,262) 95% 62%) 28%,hsl(var(--h,262) 80% 18%) 75%);box-shadow:0 0 90px hsl(var(--h,262) 90% 55%/.5)}
+#thumb{display:none;width:200px;border-radius:18px;margin-bottom:30px}
+.logos,.socials{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+.logos img{height:46px;mix-blend-mode:lighten}
+.logos .zee{height:62px}
+.logos span{display:grid;place-items:center;padding:10px;background:radial-gradient(closest-side,var(--g),transparent)}
+.socials a{flex:1 1 220px;border:1px solid #fff3;border-radius:18px;padding:26px;background:#ffffff0a}
+.count{display:flex;gap:4vw;font:clamp(40px,9vw,110px) Anton,Impact,sans-serif;margin-bottom:24px}
+.count small{display:block;font:13px Inter,sans-serif;color:#aaa}
+.wall{columns:3 240px;gap:18px}
+.wall blockquote{break-inside:avoid;background:#ffffff0d;border-radius:16px;padding:22px;margin-bottom:18px}
+.wall cite{display:block;color:#ff9a5c;font-size:13px;font-style:normal;margin-top:10px}
+footer{padding:40px 5% 140px;text-align:center;color:#aaa;font-size:14px}
+#cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:8;max-width:520px;margin:auto;background:#17152a;border:1px solid #fff3;border-radius:16px;padding:16px;font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#cookie[hidden]{display:none}
+@media(max-width:600px){header b{display:none}header nav{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#orb,canvas{display:none}#thumb{display:block}.covers .card{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><b>ASHUUU.WRITES</b><nav><a href="#reels">Reels</a><a href="#music">Music</a><a href="#book">Book</a><a href="#contact">Contact</a></nav></header>
+
+<section class="hero">
+ <h1>Ashutosh <span>Singh</span></h1>
+ <p class="badge">Video editor & colorist · Open for paid work</p>
+ <a class="btn" href="#reels">Watch my reels</a>
+</section>
+
+<section id="reels" class="covers">
+ <h2>Selected reels</h2>
+ <div class="track">
+  <a class="card" href="https://instagram.com/ashuuu.writes"><img src="reel1.jpg" alt="Cinematic Romance reel"><p>Cinematic Romance · 15.6M views</p></a>
+  <a class="card" href="https://instagram.com/ashuuu.writes"><img src="reel2.jpg" alt="Vibes and Motion reel"><p>Vibes and Motion · 1.9M views</p></a>
+  <a class="card" href="https://instagram.com/ashuuu.writes"><img src="reel3.jpg" alt="Nostalgic Cinema reel"><p>Nostalgic Cinema · 1.6M views</p></a>
+ </div>
+ <div class="arrows"><button aria-label="Previous">←</button><button aria-label="Next">→</button></div>
+</section>
+
+<section id="chapter" class="chapter">
+ <div id="orb" aria-hidden="true"></div>
+ <img id="thumb" src="reel2.jpg" alt="" loading="lazy">
+ <h2>Then comes<br>the music</h2>
+ <p>Music videos and promos, cut to the beat.</p>
+</section>
+
+<section id="music">
+ <h2>Work and collaborations</h2>
+ <div class="logos">
+  <span style="--g:#e5091466"><img src="netflix.jpg" alt="Netflix" loading="lazy"></span>
+  <span style="--g:#1ed76059"><img src="spotify.jpg" alt="Spotify" loading="lazy"></span>
+  <span style="--g:#ff323259"><img src="tseries.jpg" alt="T-Series" loading="lazy"></span>
+  <span style="--g:#00a8e166"><img src="amazon.jpg" alt="Amazon Prime" loading="lazy"></span>
+  <span style="--g:#a05aff66"><img class="zee" src="zeemusic.jpg" alt="Zee Music" loading="lazy"></span>
+ </div>
+</section>
+
+<section>
+ <h2>Follow along</h2>
+ <div class="socials">
+  <a href="https://instagram.com/ashuuu.writes"><b>Instagram →</b><p>New edits and reels</p></a>
+  <a href="https://ig.me/m/ashuuu.writes"><b>Direct message →</b><p>Quick questions</p></a>
+  <a href="mailto:ashuuuwrites01@gmail.com"><b>Email →</b><p>Briefs and files</p></a>
+ </div>
+</section>
+
+<section id="book">
+ <h2>Countdown to 2027</h2>
+ <div class="count" id="count"></div>
+ <p>Plan your New Year reel now.</p>
+</section>
+
+<section>
+ <h2>Edit sleeves</h2>
+ <p>Drag or swipe.</p>
+ <div class="track">
+  <div class="card sleeve"><img src="reel1.jpg" alt="Romance sleeve" loading="lazy"><p>Romance</p></div>
+  <div class="card sleeve"><img src="reel2.jpg" alt="Motion sleeve" loading="lazy"><p>Motion</p></div>
+  <div class="card sleeve"><img src="reel3.jpg" alt="Nostalgia sleeve" loading="lazy"><p>Nostalgia</p></div>
+  <div class="card sleeve"><img src="1000435956.jpg" alt="Ashutosh Singh" loading="lazy"><p>Behind the edit</p></div>
+ </div>
+ <div class="arrows"><button aria-label="Previous">←</button><button aria-label="Next">→</button></div>
+</section>
+
+<section id="contact">
+ <h2>Partner with me</h2>
+ <p style="margin-bottom:24px">Labels, brands and creators, send me your footage and idea.</p>
+ <p><a class="btn" href="mailto:ashuuuwrites01@gmail.com?subject=Partnership">Start a project</a></p>
+</section>
+
+<section>
+ <h2>Community wall</h2>
+ <div class="wall">
+  <blockquote>Pehchan lungi main Hazaron, laakhon, croron mein pehchan lungi tumhari edit @ashuuu.writes_ 🔥🙌<cite>film_x_editzzz</cite></blockquote>
+  <blockquote>1 million likes @ashuuu.writes_ keep growing bhai ❤️<cite>ishivtripathi</cite></blockquote>
+  <blockquote>Bhai best edit ever seen yrr hats off to your work bhai 🔥🔥🔥🔥🙌🙌<cite>ii_.aryxn</cite></blockquote>
+ </div>
+</section>
+<footer>© 2026 Ashutosh Singh · @ashuuu.writes</footer>
+
+<div id="cookie" role="region" aria-label="Cookie choice" hidden><span style="flex:1 1 220px">No tracking here. We only remember this choice on your device.</span><button class="btn" data-c="yes">Accept</button><button class="btn" data-c="no">Decline</button></div>
+
+<script>
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const clamp=v=>Math.min(1,Math.max(0,v));
+// scroll state comes only from position, so it reverses naturally
+function onScroll(){
+  const h=innerHeight,r=$("#reels").getBoundingClientRect(),c=$("#chapter").getBoundingClientRect();
+  $("#reels").style.setProperty("--p",clamp((h-r.top)/(h*.8)));
+  const p=clamp((h-c.top)/(h+c.height*.4));
+  $("#orb").style.setProperty("--h",262+p*123);
+  $("#orb").style.transform=`rotate(${p*220}deg) scale(${.8+p*.3})`;
+}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+$$(".track").forEach(t=>{
+  const a=t.nextElementSibling.children;
+  [-1,1].forEach((d,i)=>a[i].onclick=()=>t.scrollBy({left:d*t.clientWidth*.75,behavior:reduce?"auto":"smooth"}));
+  let x,s,moved;
+  t.onpointerdown=e=>{moved=false;if(e.pointerType==="mouse"){e.preventDefault();x=e.clientX;s=t.scrollLeft;t.classList.add("drag")}};
+  addEventListener("pointermove",e=>{if(x==null)return;if(Math.abs(e.clientX-x)>5)moved=true;t.scrollLeft=s-(e.clientX-x)});
+  addEventListener("pointerup",()=>{x=null;t.classList.remove("drag")});
+  t.addEventListener("click",e=>{if(moved)e.preventDefault()},true);
+});
+
+const end=new Date(2027,0,1);
+(function tick(){
+  let s=Math.max(0,Math.floor((end-Date.now())/1000));
+  $("#count").innerHTML=s?[["Days",86400],["Hours",3600],["Min",60],["Sec",1]].map(([n,u])=>{const v=Math.floor(s/u);s%=u;return`<div>${String(v).padStart(2,"0")}<small>${n}</small></div>`}).join(""):"Happy New Year";
+  setTimeout(tick,1000);
+})();
+
+let seen;try{seen=localStorage.getItem("cookie")}catch(e){}
+$("#cookie").hidden=!!seen;
+$$("[data-c]").forEach(b=>b.onclick=()=>{try{localStorage.setItem("cookie",b.dataset.c)}catch(e){}$("#cookie").hidden=true});
+
+// particles (2D canvas; page works without it)
+addEventListener("load",()=>{
+  const cv=$("#fx"),g=cv.getContext("2d");if(!g||reduce)return;
+  const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener("resize",size);
+  const P=Array.from({length:innerWidth<700?60:140},()=>[Math.random(),Math.random(),Math.random()*.8+.2]);
+  (function draw(t){
+    g.clearRect(0,0,cv.width,cv.height);g.fillStyle="#b9a8ff";
+    P.forEach(([x,y,z])=>{const yy=((y*cv.height-(scrollY*z*.4+t*z*.01))%cv.height+cv.height)%cv.height;
+      g.globalAlpha=z*.7;g.beginPath();g.arc(x*cv.width,yy,z*2,0,7);g.fill()});
+    requestAnimationFrame(draw);
+  })(0);
+});
+</script>
+</body>
+</html>

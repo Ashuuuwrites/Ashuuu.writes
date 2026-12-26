@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashutosh Singh — Video Editor & Colorist</title>
+<meta name="description" content="Video editor and colorist. Reels, music videos and promos.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@700&display=swap" rel="stylesheet">
+<link href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos" rel="stylesheet">
+<style>
+:root{--pill:#28282a;--border:rgba(255,255,255,.4);--shadow:0 4px 14px rgba(0,0,0,.16);--disp:"BubbledotICG-FinePos","Doto",monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Inter,"Segoe UI",system-ui,sans-serif;height:100vh;height:100dvh;overflow:hidden;-webkit-font-smoothing:antialiased}
+a,button{color:inherit;text-decoration:none;font:inherit;border:0;background:none;cursor:pointer}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.page{position:relative;z-index:1;height:100%;overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(16px,2.4vh,28px) clamp(14px,3vw,32px)}
+header{width:100%;max-width:720px;display:flex;align-items:center;gap:clamp(10px,2.8vw,28px);animation:down .7s cubic-bezier(.22,1,.36,1) both}
+.logo{width:46px;height:46px;flex:none;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:grid;place-items:center;overflow:hidden}
+.logo img{width:80%;height:80%;border-radius:50%;object-fit:cover}
+nav{flex:1;height:48px;background:#fff;border-radius:999px;display:flex;justify-content:space-around;align-items:center;box-shadow:var(--shadow)}
+nav button{position:relative;color:#2e2e2e;font-weight:500;font-size:clamp(12.5px,1.4vw,15px);opacity:.5;padding:12px 6px}
+nav button:hover{opacity:.75}
+nav button.on{opacity:1}
+nav button.on::after{content:"";position:absolute;left:calc(50% - 1.5px);bottom:3px;width:3px;height:3px;border-radius:50%;background:#000;box-shadow:-5px 0 #000,5px 0 #000}
+.hire{height:48px;padding:0 20px;display:flex;align-items:center;border-radius:999px;background:var(--pill);color:#c8c8c8;font-size:14px;font-weight:500;white-space:nowrap}
+.hire:hover{color:#fff;background:#323234}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;max-width:900px;padding:24px 0}
+.trust{display:flex;justify-content:center;align-items:center;margin-bottom:12px}
+.ring{width:48px;height:48px;border-radius:50%;background:var(--pill);border:1px solid var(--border);padding:4px;margin-left:-9px;box-shadow:0 0 16px var(--g)}
+.ring:first-child{margin-left:0}
+.ring div{width:100%;height:100%;border-radius:50%;background:#000;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.ring img{width:78%;height:78%;object-fit:contain;mix-blend-mode:lighten}
+.ring.zee{width:56px;height:56px}
+.ring.zee img{width:92%;height:92%}
+.note{font-size:13px;color:#c4c2c3;background:var(--pill);border:1px solid var(--border);border-radius:999px;padding:7px 16px;margin-bottom:22px}
+h1{font-family:var(--disp);font-weight:700;font-size:clamp(23px,6.2vw,76px);letter-spacing:-.05em;line-height:1.12;white-space:nowrap}
+h1 span{display:block}
+.sub{max-width:min(500px,92%);margin:18px auto 26px;font-size:clamp(15px,1.6vw,19px);color:#d0d0d0;line-height:1.55}
+.cta{display:inline-block;background:#fff;color:#000;font-weight:600;font-size:14.5px;padding:13px 28px;border-radius:999px;box-shadow:0 0 22px rgba(255,255,255,.32),0 0 44px rgba(255,255,255,.12);transition:transform .3s}
+.cta:hover{transform:translateY(-2px) scale(1.02)}
+footer{width:100%;max-width:920px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+footer i{display:block;font:700 clamp(22px,3vw,33px) var(--disp)}
+footer b{font-weight:500;font-size:clamp(18px,2.2vw,26px);font-variant-numeric:tabular-nums}
+footer p{color:#8e8e8e;font-size:12px}
+.anim{opacity:0;animation:reveal .85s var(--d,0s) cubic-bezier(.22,1,.36,1) forwards}
+@keyframes reveal{from{opacity:0;transform:translateY(22px) scale(.98);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes down{from{opacity:0;transform:translateY(-18px)}}
+dialog{margin:auto;width:min(900px,92%);max-height:82dvh;border:1px solid var(--border);border-radius:28px;background:rgba(14,14,16,.95);color:#fff;padding:24px}
+dialog::backdrop{background:rgba(0,0,0,.62);backdrop-filter:blur(6px)}
+.close{float:right;font-size:26px;line-height:1}
+h2{font:700 30px var(--disp);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:16px;margin-bottom:8px}
+.grid p,.svc p{color:#aaa;font-size:13px}
+.svc div{padding:14px 0;border-top:1px solid #333}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:720px){
+ header{flex-wrap:wrap;justify-content:space-between}
+ header .hire{height:44px}
+ nav{order:3;flex:0 0 100%;height:46px}
+ h1{font-size:6.8vw;letter-spacing:-.08em}
+ footer{grid-template-columns:1fr 1fr}
+ .grid{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.anim{opacity:1}}
+</style>
+</head>
+<body>
+<video class="bg" autoplay muted loop playsinline>
+ <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260809_012548_ef22562c-c0ae-4816-ad9d-f8922af4e6a7.mp4" type="video/mp4">
+</video>
+<div class="page">
+<header>
+ <a class="logo" href="#"><img src="1000435956.jpg" alt="Ashutosh Singh"></a>
+ <nav><button class="on">Home</button><button data-open="work">Work</button><button data-open="services">Services</button><button data-open="contact">Contact</button></nav>
+ <a class="hire dm" href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener">Hire me</a>
+</header>
+<main>
+ <div class="trust anim" style="--d:.05s">
+  <span class="ring" style="--g:rgba(229,9,20,.45)"><div><img src="netflix.jpg" alt="Netflix"></div></span>
+  <span class="ring" style="--g:rgba(30,215,96,.4)"><div><img src="spotify.jpg" alt="Spotify"></div></span>
+  <span class="ring" style="--g:rgba(255,50,50,.4)"><div><img src="tseries.jpg" alt="T-Series"></div></span>
+  <span class="ring" style="--g:rgba(0,168,225,.45)"><div><img src="amazon.jpg" alt="Amazon Prime"></div></span>
+  <span class="ring zee" style="--g:rgba(160,90,255,.45)"><div><img src="zeemusic.jpg" alt="Zee Music"></div></span>
+ </div>
+ <p class="note anim" style="--d:.1s">Work and collaborations</p>
+ <h1><span class="anim" style="--d:.12s">Video Editing</span><span class="anim" style="--d:.3s">That Feels Like Cinema</span></h1>
+ <p class="sub anim" style="--d:.35s">I’m Ashutosh Singh, a video editor and colorist. I cut reels, music videos and promos that hold attention.</p>
+ <div class="anim" style="--d:.4s"><button class="cta" data-open="work">See my work</button></div>
+</main>
+<footer>
+ <div class="anim" style="--d:.5s"><i>&lt;</i><b data-to="30" data-s="M+">0</b><p>Total views</p></div>
+ <div class="anim" style="--d:.58s"><i>%</i><b data-to="5" data-s="+">0</b><p>Years of experience</p></div>
+ <div class="anim" style="--d:.66s"><i>*</i><b data-to="1000" data-s="+">0</b><p>Projects delivered</p></div>
+ <div class="anim" style="--d:.74s"><i>#</i><b data-to="15.6" data-s="M" data-dec="1">0</b><p>Views on top reel</p></div>
+</footer>
+</div>
+
+<dialog id="work"><button class="close" aria-label="Close">×</button><h2>Selected reels</h2>
+ <div class="grid">
+  <a href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><img src="reel1.jpg" alt=""><b>Cinematic Romance</b><p>15.6M views</p></a>
+  <a href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><img src="reel2.jpg" alt=""><b>Vibes and Motion</b><p>1.9M views</p></a>
+  <a href="https://instagram.com/ashuuu.writes" target="_blank" rel="noopener"><img src="reel3.jpg" alt=""><b>Nostalgic Cinema</b><p>1.6M views</p></a>
+ </div>
+</dialog>
+<dialog id="services"><button class="close" aria-label="Close">×</button><h2>Services</h2>
+ <div class="svc">
+  <div><b>Reels and shorts</b><p>High-retention edits for Instagram, YouTube Shorts and ads.</p></div>
+  <div><b>Color grading</b><p>Cinematic, film-style looks.</p></div>
+  <div><b>Music videos and promos</b><p>Edits timed to the beat.</p></div>
+  <div><b>Audio sync and mix</b><p>Clean sound that fits the cut.</p></div>
+ </div>
+</dialog>
+<dialog id="contact"><button class="close" aria-label="Close">×</button><h2>Let’s talk</h2>
+ <div class="row">
+  <a class="cta dm" href="https://ig.me/m/ashuuu.writes" target="_blank" rel="noopener">Message on Instagram</a>
+  <a class="hire" href="mailto:ashuuuwrites01@gmail.com?subject=Video%20edit%20request">Send an email</a>
+ </div>
+</dialog>
+<script>
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.open).showModal());
+document.querySelectorAll("dialog").forEach(d=>d.onclick=e=>{if(e.target===d||e.target.className==="close")d.close()});
+document.querySelectorAll(".dm").forEach(a=>a.addEventListener("click",()=>{
+  navigator.clipboard?.writeText("Hi Ashutosh! I saw your portfolio and I want to get a video edited.").catch(()=>{});
+}));
+document.querySelectorAll("[data-to]").forEach((el,i)=>{
+  let start;const to=+el.dataset.to,dec=+el.dataset.dec||0;
+  const step=t=>{start??=t+480+i*90;const p=Math.min(1,Math.max(0,(t-start)/(1500+i*80)));
+    el.textContent=(to*(1-(1-p)**3)).toFixed(dec)+el.dataset.s;if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+});
+</script>
+</body>
+</html>
